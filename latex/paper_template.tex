@@ -1,6 +1,6 @@
 % -----------------------------------------------
 % Template for ISMIR Papers
-% 2026 version, based on previous ISMIR templates
+% 2027 version, based on previous ISMIR templates
 
 % Requirements :
 % * 6+n page length maximum
@@ -82,13 +82,13 @@ This template includes all the information about formatting manuscripts for the 
 
 \section{Paper Length \& File Size}
 
-We adopt a ``\textbf{(6+n)-page policy}'' for ISMIR \conferenceyear. That is, each paper may have a maximum of six pages of technical content (including figures and tables), with additional optional pages that contain only references and optional acknowledgments, AI Usage Statement and Ethics Statement. \textbf{Note that acknowledgments should not be included in the anonymized submission.}
+We adopt a ``\textbf{(6+n)-page policy}'' for ISMIR \conferenceyear. That is, each paper may have a maximum of six pages of technical content (including figures and tables), with additional pages that contain only references, the mandatory Ethics Statement, and optional AI Usage Statement, Reproducibility Statement, and acknowledgments. \textbf{Note that acknowledgments should not be included in the anonymized submission.}
 
 Paper should be submitted as a PDF file. \textbf{The file size is limited to 10MB.} Please compress images and figures as necessary before submitting.
 
 \begin{figure}
   \centering
-  \includegraphics[alt={ISMIR 2026 template example image},width=0.9\linewidth]{example.png}
+  \includegraphics[alt={ISMIR 2027 template example image},width=0.9\linewidth]{example.png}
   \caption{Figure captions should be placed below the figure.}
   \label{fig:example}
 \end{figure}
@@ -183,23 +183,26 @@ All bibliographical references should be listed at the end of the submission, in
 
 \textbf{As submission is double blind, refer to your own published work in the third person.} That is, use ``In the previous work of \cite{Mueller21_FMP_SPRINGER},'' not ``In our previous work \cite{Lerch23_AudioContentAnalysis_WILEY}.'' If you cite your other papers that are not widely available (e.g., a journal paper under review), use anonymous author names in the citation, e.g., an author of the form ``A. Anonymous.''
 
-\section{Acknowledgments}
-
-You may include an optional Acknowledgments section in your camera-ready version to refer to any individuals or organizations that should be acknowledged in your paper. \textbf{Do not include the Acknowledgments section in your submitted manuscript.} The Acknowledgments section does \textit{not} count towards the page limit for scientific content.
-
-\section{AI Usage Statement}
-
-In line with the ISMIR 2026 AI Usage Policy, if you need to declare and explain the use of AI tools in the work described in the paper, you can do so by including a section titled ``AI Usage Statement" at the end of the paper. The AI Usage Statement section can be included both at submission time and in your camera-ready version. See the Call for Papers and Author Guidelines for more details. The AI Usage Statement section does \textit{not} count towards the page limit for scientific content. 
+\section{Research involving human participants} 
+If the research presented involves direct interactions between the researchers and human participants, or between a technical system and human participants, authors are expected to describe how they followed existing protocols in their institutions (e.g., human subject research accreditation, IRB, REC) and went through the relevant research ethics review process. In cases when no formal process exists, or the research has been deemed low-risk and exempt from ethics review, authors should still describe the ethical manner in which the work was conducted. 
 
 \section{Ethics Statement}
+Authors are required to include an Ethics Statement section (between the Conclusion and Acknowledgements sections) to address known or anticipated consequences of the research. Topics include, but are not limited to, studies that involve human participants, practices to data set releases, potentially harmful insights, methodologies and applications, potential conflicts of interest and sponsorship, discrimination/bias/fairness concerns, privacy and security issues, legal compliance, and research integrity issues. \textit{The mandatory ethics statement will not count toward the 6-page limit, but should not be more than 1 page.}
 
-You may include an optional Ethics Statement section at the end of the paper to provide additional ethical considerations related to your paper. The Ethics Statement section can be included both at submission time and in your camera-ready version. See the Call for Papers and Submission Guidelines for details. The Ethics Statement section does \textit{not} count towards the page limit for scientific content.
+\section{Reproducibility Statement}
+It is important that the work published in ISMIR is reproducible. Authors are strongly encouraged to include a paragraph-long Reproducibility Statement after the Ethics Statement to discuss the efforts that have been made to ensure reproducibility. This paragraph should not itself describe details needed for reproducing the results, but rather reference the parts of the main paper and supplemental materials that will help with reproducibility. \textit{This optional reproducibility statement will not count toward the 6-page limit, but should not be more than 1 paragraph.}
+
+\section{AI Usage Statement}
+In line with the ISMIR 2027 AI Usage Policy, if you need to declare and explain the use of AI tools in the work described in the paper, you can do so by including a section titled ``AI Usage Statement" at the end of the paper. The AI Usage Statement section can be included both at submission time and in your camera-ready version. See the Call for Papers and Author Guidelines for more details. The AI Usage Statement section does \textit{not} count towards the page limit for scientific content. 
+
+\section{Acknowledgments}
+You may include an optional Acknowledgments section in your camera-ready version to refer to any individuals or organizations that should be acknowledged in your paper. \textbf{Do not include the Acknowledgments section in your submitted manuscript.} The Acknowledgments section does \textit{not} count towards the page limit for scientific content.
 
 \section{Camera Ready Preparation}\label{sec:cameraready}
 
 \textbf{The camera-ready version should include the names, affiliations and email addresses of the authors.} Authors' names are centered. The lead author's name is to be listed first (left-most), and the co-authors' names after. If the addresses for all authors are the same, include the address only once, centered. If the authors have different addresses, put the addresses, evenly spaced, under each authors' name. To display the author information in \LaTeX, please remove the global option `submission' when importing the `ismir' package (i.e., \texttt{\textbackslash usepackage\{ismir\}} in line 16).
 
-\textbf{Please make sure that the author names, paper title and proceedings title are shown correctly in the copyright notice.} For \LaTeX\ users, the proceedings title will be automatically loaded when you remove the global option `submission' when importing the `ismir' package (i.e., \texttt{\textbackslash usepackage\{ismir\}} in line 16). For Word users, you will need to manually replace ``submitted to \textit{ISMIR}, 2026'' to ``in \textit{Proc. of the 27th Int. Society for Music Information Retrieval Conf.}, Abu Dhabi, UAE, 2026.''
+\textbf{Please make sure that the author names, paper title and proceedings title are shown correctly in the copyright notice.} For \LaTeX\ users, the proceedings title will be automatically loaded when you remove the global option `submission' when importing the `ismir' package (i.e., \texttt{\textbackslash usepackage\{ismir\}} in line 16). For Word users, you will need to manually replace ``submitted to \textit{ISMIR}, 2027'' to ``in \textit{Proc. of the 28th Int. Society for Music Information Retrieval Conf.}, London, UK, 2027.''
 
 \textbf{You must also remove all line numbers from the final camera-ready version.} This can be done in \LaTeX\ by removing the global option `submission' when importing the ismir package (i.e., \texttt{\textbackslash usepackage\{ismir\}} in line 16). This can be done in Microsoft Word by selecting ``Layout > Line Numbers > None.''
 
